@@ -1,0 +1,51 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 40px;
+  background: #f0f2f5;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 50px;
+  font-size: 34px;
+  color: #333;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.project {
+  background: white;
+  border-radius: 14px;
+  padding: 25px;
+  text-decoration: none;
+  color: #222;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.project h2 {
+  margin: 0 0 10px;
+  font-size: 22px;
+  color: #333;
+}
+
+.project p {
+  margin: 0;
+  font-size: 15px;
+  color: #555;
+}
+
+.project:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  border-color: #bbb;
+}
+
